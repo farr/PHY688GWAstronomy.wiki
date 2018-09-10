@@ -11,6 +11,7 @@
 | | [Abbott, et al. (2016)](https://ui.adsabs.harvard.edu/#abs/2016PhRvL.116f1102A/abstract) | GW150914: The One That Started it All | | | 
 | | [Abbott, et al. (2016)](https://ui.adsabs.harvard.edu/#abs/2016PhRvX...6d1015A/abstract) | Summary of O1 LIGO BBH | | |
 | *GW Detectors* | | | | |
+| | [Hellings & Downs (1983)](https://ui.adsabs.harvard.edu/#abs/1983ApJ...265L..39H/abstract) | Using pulsars to detect GWs! | | | 
 | *Cosmology With GW Sources* | | | | |
 | *Multimessenger Astronomy* | | | | |
 | *GW Data Analysis* | | | | |
